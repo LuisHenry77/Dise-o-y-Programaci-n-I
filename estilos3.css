@@ -1,0 +1,82 @@
+<style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fffaf9;
+      color: #5c3d2e;
+    }
+
+    header {
+      background-color: #f8c8dc;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #8b3a62;
+    }
+
+    nav {
+      background-color: #ffe0ec;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #8b3a62;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #c94f7c;
+    }
+
+    .contenido {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .contenido h2 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .contenido p {
+      font-size: 1.1em;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #f8c8dc;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      color: #8b3a62;
+    }
+  </style>
